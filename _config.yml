@@ -13,6 +13,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - VERSIONS.md
+  - PUBLICATION_SOURCES.md
   - vendor
   - .github
   - .gitignore

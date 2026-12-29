@@ -51,7 +51,7 @@ Visit http://127.0.0.1:4000.
 
 ### Publication accuracy
 
-Some research entries are described as **conference work**, not as verified published proceedings. Review their official titles, authors, statuses, dates, and URLs before publishing. Some news dates are approximate and should also be confirmed. The site intentionally does not fabricate DOI links.
+The publication list was checked against Google Scholar and publisher DOI records on December 29, 2026. Published papers and preprints have explicit status labels and DOI links. Additional ASME conference-program entries are stored separately in `_data/conference_work.yml`. See [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md) for verification notes. Update these records when final publication details become available.
 
 ### CV
 

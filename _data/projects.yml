@@ -1,7 +1,27 @@
+- title: "Bearing Fault Diagnosis & Remaining Useful Life"
+  slug: "bearing-rul"
+  category: "AI / Research"
+  featured: true
+  year: "2026"
+  image: ""
+  accent: "teal"
+  description: "Frequency-domain feature learning with a Bayesian-optimized 1-D CNN for bearing fault diagnosis and remaining useful life prediction."
+  tags: ["Predictive Maintenance", "1D-CNN", "Bayesian Optimization"]
+  link: "https://doi.org/10.1007/s00170-026-19641-x"
+- title: "Fabric Surface Pattern Reconstruction"
+  slug: "fabric-tensor"
+  category: "Computer Vision"
+  featured: true
+  year: "2026"
+  image: ""
+  accent: "violet"
+  description: "Tensor completion for reconstructing missing fabric surface patterns while preserving structure for intelligent quality inspection."
+  tags: ["Tensor Completion", "Computer Vision", "Quality Inspection"]
+  link: "https://doi.org/10.1007/s00170-026-19090-6"
 - title: "Agentic AI for Bearing Fault Diagnosis"
   slug: "agentic-bearing"
   category: "AI / Research"
-  featured: true
+  featured: false
   year: "2026"
   image: ""
   accent: "teal"
@@ -11,13 +31,13 @@
 - title: "AM-ArtifactRAG"
   slug: "am-rag"
   category: "LLM / Research"
-  featured: true
+  featured: false
   year: "2026"
   image: ""
   accent: "blue"
   description: "Hybrid semantic and lexical retrieval to extract structured, citation-grounded information from additive manufacturing literature."
   tags: ["RAG", "FAISS", "BM25"]
-  link: ""
+  link: "https://imece.secure-platform.com/a/solicitations/281/sessiongallery/24682/application/191895"
 - title: "Smart Manufacturing Raster-Angle Monitoring"
   slug: "raster"
   category: "Manufacturing / Research"
@@ -25,9 +45,9 @@
   year: "2026"
   image: ""
   accent: "violet"
-  description: "Wireless vibration sensing and trajectory-aware machine learning for identifying manufacturing process states."
+  description: "G-code-coupled wireless vibration monitoring for raster-angle intrusion detection in fused filament fabrication. Preprint available on Research Square."
   tags: ["Additive Manufacturing", "Sensors", "Machine Learning"]
-  link: ""
+  link: "https://doi.org/10.21203/rs.3.rs-11235535/v1"
 - title: "AI-Enhanced IoT Security"
   slug: "iot-security"
   category: "AI / Security"
@@ -36,7 +56,7 @@
   accent: "blue"
   description: "Machine-learning and LLM-based methods for anomaly detection and malicious-device identification in IoT networks."
   tags: ["IoT", "Cybersecurity", "LLMs"]
-  link: "https://ieeexplore.ieee.org/document/11175688"
+  link: "https://doi.org/10.1109/ACCESS.2025.3613588"
 - title: "3D Anti-Splashing Surfaces"
   slug: "anti-splash"
   category: "Engineering / Research"
@@ -45,7 +65,7 @@
   accent: "teal"
   description: "Design and simulation of bio-inspired impact surfaces to reduce droplet splashing."
   tags: ["CFD", "3D Printing", "Fluid Mechanics"]
-  link: "https://pubs.aip.org/aip/pof/article/36/1/013323/3052837"
+  link: "https://doi.org/10.1063/5.0175724"
 - title: "Centralized ICU Monitoring"
   slug: "icu"
   category: "Embedded Systems"
