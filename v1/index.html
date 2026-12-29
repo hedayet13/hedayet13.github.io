@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hedayetul Islam — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Fira+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.png" />
+  <!-- Styles -->
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">HI</div>
+        <span>Hedayetul&nbsp;Islam</span>
+      </div>
+
+      <!-- Desktop links -->
+      <!-- Desktop links -->
+      <!-- Desktop links -->
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html">About Me!</a>
+        <a href="project.html">Projects</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#news">News!</a>
+        <a href="#contact" class="btn">Contact</a>
+        <a href="Documents/cv.pdf" target="_blank" class="btn hide-mobile">CV</a>
+
+        <!-- Theme toggle (NEW) -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+          <span class="icon icon-sun">☼</span>
+          <span class="icon icon-moon">☾</span>
+        </button>
+      </nav>
+
+
+      <!-- Theme toggle (outside nav-links) -->
+
+
+      <!-- Mobile menu toggle -->
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
+
+        <span aria-hidden="true">☰</span>
+        <span class="visually-hidden">Toggle menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <nav id="mobileMenu" class="drawer" aria-label="Mobile">
+      <a href="about.html">About Me!</a>
+      <a href="#projects">Projects</a>
+      <a href="#presentations">Presentations</a>
+      <a href="#news">News!</a>
+      <a href="#contact">Contact</a>
+      <a href="Documents/cv.pdf" target="_blank">CV</a>
+      <button id="themeToggleMobile" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+        <span class="icon icon-sun">☼</span>
+        <span class="icon icon-moon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="chip">Hello, my name is</div>
+    <h1 class="title">Hedayetul Islam</h1>
+    <h2 class="subtitle">
+      I build things for
+      <span class="rotator" aria-live="polite">
+        <span class="word">biotech</span>
+        <span class="word">automation</span>
+        <span class="word">nature</span>
+      </span>
+    </h2>
+
+    <p class="intro">
+      I am an electrical engineer with expertise in embedded systems and medical image processing, and additional experience in design, 3D printing, and software development. My research focuses on cybersecurity in
+  advanced manufacturing systems, predictive maintenance, intelligent
+  condition monitoring, and fault diagnosis using data-driven methods.
+      <a href="about.html" style="color: var(--brand); font-weight:700; text-decoration:none;">More →</a>
+    </p>
+
+    <div class="cta-row">
+      <a class="btn" href="project.html">View projects</a>
+      <a class="btn yt" href="https://www.youtube.com/@hedayetulislam8211" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn" href="https://github.com/hedayet13" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="Documents/cv.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </section>
+
+
+  <!-- <section class="stats">
+  <div class="stat"><strong>4+</strong><span>Years in Embedded</span></div>
+  <div class="stat"><strong>25</strong><span>Projects</span></div>
+  <div class="stat"><strong>8</strong><span>Publications</span></div>
+  <div class="stat"><strong>3</strong><span>Talks / Workshops</span></div>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills & Tools</h2>
+  <ul class="skill-tags">
+    <li>Embedded C/C++</li><li>ESP32</li><li>STM32</li>
+    <li>Python</li><li>PyTorch</li><li>OpenCV</li>
+    <li>Signal Processing</li><li>CFD (Fluent)</li><li>SolidWorks</li>
+    <li>PCB Design</li><li>3D Printing</li><li>Flutter</li>
+  </ul>
+</section> -->
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  <script>
+    const t = document.getElementById('toTop');
+    window.addEventListener('scroll', () => t.classList.toggle('show', scrollY > 600));
+    t.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+
+
+
+  <!-- PROJECTS -->
+  <section id="recent-projects" class="recent-projects">
+  <div class="container">
+    <div class="rp-head">
+      <h2>Recent Projects</h2>
+      <a class="rp-more" href="project.html">Load more</a>
+    </div>
+
+    <div id="recentProjectsGrid" class="rp-grid"></div>
+  </div>
+</section>
+
+<!-- Recent projects renderer -->
+
+
+
+  <!-- PRESENTATIONS -->
+  <section id="presentations">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Presentations</h2>
+          <div class="section-desc">Slides and short decks from research and engineering work.</div>
+        </div>
+      </div>
+
+      <div class="list">
+        <a href="Documents/presentations/surface.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>Design, Fabrication and Performance Analysis of Anti‑splashing surface</span>
+        </a>
+        <a href="Documents/presentations/icuMonitoring.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>Centralized ICU Monitoring service at Chittagong General Hospital</span>
+        </a>
+        <a href="Documents/presentations/rsa.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>Public Key Cryptography (RSA)</span>
+        </a>
+        <a href="Documents/presentations/spr.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>Surface Plasmon Resonance</span>
+        </a>
+        <a href="Documents/presentations/wearableDevice.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>Battery‑Free Health Monitoring with Optical Power Transfer</span>
+        </a>
+        <a href="Documents/presentations/dcVariablePowerSupply.pdf" target="_blank" rel="noopener">
+          <span class="bullet"></span>
+          <span>DC Variable Power Supply with Short‑circuit Protection</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>News (Under maintenance)</h2>
+          <div class="section-desc">Most recent updates (last 5).</div>
+        </div>
+        <a class="btn" href="news.html">View all news</a>
+      </div>
+
+      <ul id="newsList" class="news-list" aria-live="polite"></ul>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p>I am open to research collaborations, academic discussions, and opportunities related to smart manufacturing, predictive maintenance, and trustworthy AI.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn" href="mailto:islamhedayet67@gmail.com?subject=Feedback&body=Message">Say hello</a>
+      <a class="btn" href="Documents/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+  </section>
+
+
+  <div class="socials">
+    <a href="https://scholar.google.com/citations?user=d3VplMYAAAAJ&hl=en" target="_blank" aria-label="Google Scholar">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+        <!-- Book + cap icon styled for Google Scholar -->
+        <path d="M12 3L1 9l11 6 9-4.91V20h2V9L12 3zM4 11.45V20h7v-5H4z" />
+      </svg>
+    </a>
+
+    <a href="https://github.com/hedayet13" target="_blank" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path
+          d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.1-1.7-1.1-1.7-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1 3 .8.1-.7.3-1 .6-1.3-2.5-.3-5.1-1.2-5.1-5.4 0-1.2.4-2.2 1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1 .8-.2 1.7-.4 2.6-.4.9 0 1.8.1 2.6.4 2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1 1.8 1 3 0 4.2-2.6 5-5.1 5.4.3.2.6.8.6 1.6v2.3c0 .3.2.7.8.6A10.9 10.9 0 0023.5 12c0-6.4-5.1-11.5-11.5-11.5z" />
+      </svg>
+    </a>
+    <a href="https://orcid.org/0009-0007-5734-5316" target="_blank" aria-label="ORCID">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path
+          d="M12 0a12 12 0 100 24A12 12 0 0012 0zm-3.2 7.4v9.3H6.8V7.4h2zm3.5 0c2.9 0 4.6 1.9 4.6 4.7s-1.7 4.7-4.6 4.7h-2.2V7.4h2.2zm-.1 1.9h-1v5.7h1c1.6 0 2.6-1.1 2.6-2.9s-1-2.8-2.6-2.8z" />
+      </svg>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=100088359264911" target="_blank" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path
+          d="M22.5 0H1.5C.7 0 0 .7 0 1.5v21c0 .8.7 1.5 1.5 1.5h11.3v-9.2H9.7V10.5h3.1V8.1c0-3.1 1.9-4.8 4.6-4.8 1.3 0 2.4.1 2.7.1v3.2h-1.8c-1.4 0-1.7.7-1.7 1.6v2.3h3.4l-.4 3.3h-3v9.2h5.9c.8 0 1.5-.7 1.5-1.5v-21C24 .7 23.3 0 22.5 0z" />
+      </svg>
+    </a>
+
+
+    <a href="https://www.instagram.com/hedayet.13" target="_blank" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+        <!-- outer rounded square -->
+        <path
+          d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7z" />
+        <!-- camera lens -->
+        <path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z" />
+        <!-- flash/dot -->
+        <circle cx="17.5" cy="6.5" r="1.5" />
+      </svg>
+    </a>
+
+
+
+    <!-- <a href="https://www.linkedin.com/in/md-hedayetul-islam-329205197/" target="_blank" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path d="M20.45 20.45h-3.55v-5.4c0-1.29-.02-2.96-1.8-2.96-1.8 0-2.07 1.4-2.07 2.85v5.5H9.48V9h3.4v1.56h.05c.47-.9 1.6-1.84 3.3-1.84 3.53 0 4.18 2.32 4.18 5.34v6.39zM5.34 7.43a2.07 2.07 0 11.01-4.14 2.07 2.07 0 01-.01 4.14zM7.1 20.45H3.57V9h3.53v11.45zM22.23 0H1.77C.8 0 0 .8 0 1.77v20.46C0 23.2.8 24 1.77 24h20.46C23.2 24 24 23.2 24 22.23V1.77C24 .8 23.2 0 22.23 0z"/>
+      </svg>
+    </a> -->
+    <a href="mailto:islamhedayet67@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+        <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+      </svg>
+    </a>
+  </div>
+
+  <footer style="margin-top: 12px;">
+    V2.0 Designed by Hedayetul Islam · All rights reserved
+  </footer>
+
+
+<script src="js/global.js"></script>
+<script src="js/recent-projects.js"></script>
+
+</body>
+
+</html>

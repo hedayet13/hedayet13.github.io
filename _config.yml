@@ -1,0 +1,26 @@
+title: "Md. Hedayetul Islam Chy"
+short_title: "Hedayetul Islam"
+description: "Ph.D. researcher working at the intersection of artificial intelligence, predictive maintenance, smart manufacturing, and cyber-physical systems."
+url: "https://hedayet13.github.io"
+baseurl: ""
+email: "islamhedayet67@gmail.com"
+author: "Md. Hedayetul Islam Chy"
+repository: "hedayet13/hedayet13.github.io"
+markdown: kramdown
+permalink: pretty
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - VERSIONS.md
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE
+social:
+  github: "https://github.com/hedayet13"
+  scholar: "https://scholar.google.com/citations?user=d3VplMYAAAAJ&hl=en"
+  orcid: "https://orcid.org/0009-0007-5734-5316"
+  youtube: "https://www.youtube.com/@hedayetulislam8211"
+profile_image: "/images/hedayet.jpg"
+cv_file: "/Documents/cv.pdf"

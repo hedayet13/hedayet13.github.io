@@ -1,0 +1,20 @@
+- number: "01"
+  icon: "◈"
+  title: "Artificial Intelligence & Agentic Systems"
+  description: "Intelligent learning, autonomous model selection, trustworthy decisions, and explainable methods for engineering applications."
+  keywords: ["Agentic AI", "LLMs", "Explainable AI"]
+- number: "02"
+  icon: "⌁"
+  title: "Predictive Maintenance & Fault Diagnosis"
+  description: "Machine-learning and signal-processing approaches to monitor industrial systems, detect faults, and improve operational reliability."
+  keywords: ["Condition Monitoring", "Acoustics", "Vibration"]
+- number: "03"
+  icon: "▤"
+  title: "Smart Manufacturing & Digital Systems"
+  description: "Sensor-driven analytics for additive manufacturing, cyber-physical systems, and data-informed production processes."
+  keywords: ["Additive Manufacturing", "IoT", "Cyber-Physical Systems"]
+- number: "04"
+  icon: "◎"
+  title: "Computer Vision & Intelligent Sensing"
+  description: "Computer vision, multimodal sensing, and data-centric tools that help interpret complex physical environments."
+  keywords: ["Computer Vision", "Embedded Systems", "Sensor Fusion"]

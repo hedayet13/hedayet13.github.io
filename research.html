@@ -1,0 +1,10 @@
+---
+layout: page
+title: Research
+permalink: /research/
+eyebrow: "RESEARCH / INTERESTS"
+description: "My work connects AI, sensing, data analysis, and cyber-physical engineering systems."
+---
+<section class="section"><div class="container"><div class="research-grid research-page-grid">{% for area in site.data.research %}<article class="research-card"><div class="research-symbol">{{ area.icon }}</div><span class="research-number">{{ area.number }}</span><h3>{{ area.title }}</h3><p>{{ area.description }}</p><div class="research-tags">{% for keyword in area.keywords %}<span>{{ keyword }}</span>{% endfor %}</div></article>{% endfor %}</div></div></section>
+<section class="section soft-section"><div class="container"><div class="section-heading"><div><div class="eyebrow">CURRENT DIRECTIONS</div><h2>Questions driving my work<span class="accent-dot">.</span></h2></div></div><div class="direction-list"><article><span>01</span><div><h3>Can AI systems make better, more transparent maintenance decisions?</h3><p>Investigating robust models and evidence-guided decision-making in acoustic and vibration-based fault diagnosis.</p></div></article><article><span>02</span><div><h3>How can intelligent sensing improve manufacturing quality?</h3><p>Combining process measurements and machine learning to identify meaningful manufacturing states and anomalies.</p></div></article><article><span>03</span><div><h3>How can research knowledge be easier to discover and reuse?</h3><p>Applying retrieval-augmented generation and structured extraction to technical literature.</p></div></article></div></div></section>
+{% include contact-cta.html %}

@@ -1,0 +1,9 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+eyebrow: "SCHOLARLY OUTPUT"
+description: "Journal papers and conference research across AI, intelligent systems, and engineering."
+---
+<section class="section"><div class="container"><div class="list-toolbar"><span>Selected journal and conference work</span><a class="text-link" href="{{ site.social.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div><div class="publication-list">{% assign papers = site.data.publications | sort: 'year' | reverse %}{% for publication in papers %}{% include publication.html publication=publication %}{% endfor %}</div><p class="content-disclaimer">Note: Conference-work entries are intentionally not labeled as peer-reviewed publications unless final publication details are verified. Update <code>_data/publications.yml</code> as proceedings and DOI links become available.</p></div></section>
+{% include contact-cta.html %}

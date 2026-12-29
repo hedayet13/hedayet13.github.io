@@ -1,0 +1,17 @@
+<header class="site-header" id="top">
+  <div class="nav-container">
+    <a href="{{ '/' | relative_url }}" class="brand" aria-label="Home"><span class="brand-mark">HI<span>.</span></span><span class="brand-title">Hedayetul Islam</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      {% assign links = 'About|/about/,Research|/research/,Publications|/publications/,Projects|/projects/,News|/news/' | split: ',' %}
+      {% for item in links %}{% assign parts = item | split: '|' %}<a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] %}aria-current="page"{% endif %}>{{ parts[0] }}</a>{% endfor %}
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-cv" href="{{ site.cv_file | relative_url }}" target="_blank" rel="noopener noreferrer">Download CV <span aria-hidden="true">↗</span></a>
+      <button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/projects/' | relative_url }}">Projects</a><a href="{{ '/news/' | relative_url }}">News</a><a href="{{ site.cv_file | relative_url }}" target="_blank">CV ↗</a>
+  </nav>
+</header>
