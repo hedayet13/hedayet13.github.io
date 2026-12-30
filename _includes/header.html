@@ -2,7 +2,7 @@
   <div class="nav-container">
     <a href="{{ '/' | relative_url }}" class="brand" aria-label="Home"><span class="brand-mark">HI<span>.</span></span><span class="brand-title">Hedayetul Islam</span></a>
     <nav class="desktop-nav" aria-label="Primary navigation">
-      {% assign links = 'About|/about/,Research|/research/,Publications|/publications/,Projects|/projects/,News|/news/' | split: ',' %}
+      {% assign links = 'About|/about/,Publications|/publications/,Projects|/projects/,News|/news/' | split: ',' %}
       {% for item in links %}{% assign parts = item | split: '|' %}<a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] %}aria-current="page"{% endif %}>{{ parts[0] }}</a>{% endfor %}
     </nav>
     <div class="nav-actions">
@@ -12,6 +12,6 @@
     </div>
   </div>
   <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
-    <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/projects/' | relative_url }}">Projects</a><a href="{{ '/news/' | relative_url }}">News</a><a href="{{ site.cv_file | relative_url }}" target="_blank">CV ↗</a>
+    <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/projects/' | relative_url }}">Projects</a><a href="{{ '/news/' | relative_url }}">News</a><a href="{{ site.cv_file | relative_url }}" target="_blank">CV ↗</a>
   </nav>
 </header>
