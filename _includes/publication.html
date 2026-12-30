@@ -1,11 +1,11 @@
 <article class="publication-item">
   <div class="pub-year">{{ include.publication.year }}</div>
   <div class="pub-content">
-    <div class="pub-meta"><span class="pub-kind">{{ include.publication.type | escape }}</span><span>{{ include.publication.venue | escape }}{% if include.publication.citation %} · {{ include.publication.citation | escape }}{% endif %}</span></div>
+    <div class="pub-meta"><span class="pub-kind" data-kind="{{ include.publication.type | downcase | replace: ' ', '-' | escape }}">{{ include.publication.type | escape }}</span><span>{{ include.publication.venue | escape }}{% if include.publication.citation %} · {{ include.publication.citation | escape }}{% endif %}</span></div>
     <h3>{{ include.publication.title | escape }}</h3>
     <p>{{ include.publication.authors | escape }}</p>
     <div class="pub-bottom">
-      <span class="pub-status">{{ include.publication.status | escape }}</span>
+      <span class="pub-status" data-kind="{{ include.publication.status | downcase | replace: ' ', '-' | escape }}">{{ include.publication.status | escape }}</span>
       {% if include.publication.url != empty and include.publication.url != nil %}<a href="{{ include.publication.url | escape }}" target="_blank" rel="noopener noreferrer">{{ include.publication.link_label | default: 'View paper' | escape }} ↗</a>{% endif %}
       {% if include.publication.doi %}<span class="pub-doi">DOI: {{ include.publication.doi | escape }}</span>{% endif %}
     </div>
