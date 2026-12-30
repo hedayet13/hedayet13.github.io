@@ -51,7 +51,7 @@ Visit http://127.0.0.1:4000.
 
 ### Publication accuracy
 
-The publication list was checked against Google Scholar and publisher DOI records on December 29, 2026. Published papers and preprints have explicit status labels and DOI links. Additional ASME conference-program entries are stored separately in `_data/conference_work.yml`. See [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md) for verification notes. Update these records when final publication details become available.
+The publication list was checked against Google Scholar and publisher DOI records on December 29, 2026. Published papers and preprints have explicit status labels and DOI links. Additional ASME conference-program entries are stored separately in `_data/conference_work.yml`; NAMRC manuscripts supplied by the author on December 30 are stored in `_data/submissions.yml` with status **Submitted**. See [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md) for verification notes. Update these records when final publication details become available.
 
 ### CV
 

@@ -20,4 +20,10 @@ The previous ASME entries are retained separately as conference-program contribu
 - [Paper 191895: A Query-Driven LLM Framework for Structured Extraction From Additive Manufacturing Test-Artifact Literature](https://imece.secure-platform.com/a/solicitations/281/sessiongallery/24682/application/191895)
 - [Paper 191856: Few-Shot Transfer Learning for Acoustic Signal-Based Bearing Fault Diagnosis Under Known and Unknown Conditions](https://imece.secure-platform.com/a/solicitations/281/sessiongallery/24890/application/191856)
 
-The archived `v1/` website is unchanged by this publication update.
+## NAMRC 55 submissions
+
+On December 30, 2026, the user supplied an EasyChair screenshot showing two submitted manuscripts for SME NAMRC 55. The exact manuscript titles and author order are recorded in `_data/submissions.yml`; both are labeled **Submitted**. No acceptance, publication, DOI, or public manuscript link was supplied.
+
+The [official NAMRC site](https://namrc.sme.org/) confirms that NAMRC 55 takes place in 2027. The year displayed with the submitted manuscripts is the conference year. The submission dates are unknown. The News entry uses December 30, 2026 as its website announcement date, explicitly labeled “Update posted,” rather than as either manuscript's submission date.
+
+The archived `v1/` website is unchanged by these updates.

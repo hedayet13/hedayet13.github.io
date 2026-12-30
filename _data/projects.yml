@@ -25,9 +25,19 @@
   year: "2026"
   image: ""
   accent: "teal"
-  description: "Feedback-guided CNN architecture selection for acoustic bearing fault diagnosis, with an emphasis on compact, accurate models."
+  description: "Feedback-guided agentic AI for compact CNN architecture selection in acoustic bearing fault diagnosis. Manuscript submitted to SME NAMRC 55 (2027)."
   tags: ["Agentic AI", "1D-CNN", "Acoustic Signals"]
-  link: ""
+  link: "/publications/#submitted-manuscripts"
+- title: "Joint Multichannel Tensor Decomposition for Bearing RUL"
+  slug: "tensor-bearing-rul"
+  category: "AI / Research"
+  featured: false
+  year: "2026"
+  image: ""
+  accent: "blue"
+  description: "An intelligent predictive maintenance framework based on joint multichannel tensor decomposition for bearing remaining useful life prediction. Manuscript submitted to SME NAMRC 55 (2027)."
+  tags: ["Tensor Decomposition", "Predictive Maintenance", "Remaining Useful Life"]
+  link: "/publications/#submitted-manuscripts"
 - title: "AM-ArtifactRAG"
   slug: "am-rag"
   category: "LLM / Research"
