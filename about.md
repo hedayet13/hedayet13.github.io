@@ -21,7 +21,9 @@ description: "My academic journey, research focus, education, recognition, and s
           <h3>{{ mentee.name | escape }}</h3>
           <p>{{ mentee.institution | escape }}</p>
           <p>{{ mentee.period | escape }}</p>
-          <a class="text-link" href="https://scholar.google.com/scholar?hl=en&amp;q={{ mentee.scholar_query | url_encode }}" aria-label="Find research by {{ mentee.name | escape }} on Google Scholar">Search Google Scholar <span aria-hidden="true">↗</span></a>
+          {% if mentee.scholar_url %}
+          <a class="text-link" href="{{ mentee.scholar_url | escape }}" aria-label="{{ mentee.name | escape }} on Google Scholar">Google Scholar <span aria-hidden="true">↗</span></a>
+          {% endif %}
         </div>
       </article>
       {% endfor %}
