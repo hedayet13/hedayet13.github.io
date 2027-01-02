@@ -9,6 +9,13 @@
 
 .pub-doi{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
 
+#student-mentoring{scroll-margin-top:82px}
+.mentee-card{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:16px;padding:clamp(16px,3vw,27px);border-inline-start:3px solid var(--accent)}
+.mentee-card .mentee-initials{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--glow);color:var(--accent);font-size:13px;letter-spacing:.05em}
+.mentee-details h3{margin:0 0 4px;overflow-wrap:anywhere}
+.mentee-details p+p{margin-top:3px}
+.mentee-details .text-link{display:inline-block;margin-top:10px}
+
 .news-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .news-badge{display:inline-flex;align-items:center;background:var(--glow);color:var(--accent);padding:4px 8px;border-radius:5px;font-size:10px;font-weight:800;line-height:1.5}
 

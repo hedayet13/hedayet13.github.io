@@ -1,0 +1,20 @@
+- name: Angela Sicaja
+  initials: AS
+  institution: Old Dominion University
+  period: During my doctoral studies
+  scholar_query: 'author:"A Sicaja" "raster-angle intrusion detection"'
+- name: Riya Biswas
+  initials: RB
+  institution: University of Chittagong
+  period: During my master’s studies
+  scholar_query: 'author:"R Biswas" "design optimization of anti-splashing targets"'
+- name: Md Saifuzzaman Sohan
+  initials: MS
+  institution: University of Chittagong
+  period: During my master’s studies
+  scholar_query: 'author:"MS Sohan" "malicious devices identification"'
+- name: Fahim Ashab
+  initials: FA
+  institution: University of Chittagong
+  period: During my master’s studies
+  scholar_query: 'author:"F Ashab" "malicious devices identification"'
